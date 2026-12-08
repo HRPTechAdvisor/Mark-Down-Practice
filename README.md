@@ -36,10 +36,10 @@ We also embrace technology and artificial intelligence as tools for making the w
 
 ## 👍📱🔔 Connect with Us 👍📱🔔
 
-- **Website:** [Real Established Portal]([therealestablishedportal.myportfolio.com](https://therealestablishedportal.myportfolio.com/))
-- **Instagram:** [@DjTrippiePea] [(https://www.instagram.com/djtrippiepea/)]
-- **Facebook:** [@DjTrippiePea][(https://www.facebook.com/DjTrippiePea/)]
-- **Twitter:** [@DjTrippiePea] [(https://twitter.com/DJTrippiePea)]
+- **Website:** [Real Established Portal](https://therealestablishedportal.myportfolio.com/)
+- **Instagram:** [@DjTrippiePea](https://www.instagram.com/djtrippiepea/)
+- **Facebook:** [@DjTrippiePea](https://www.facebook.com/DjTrippiePea/)
+- **Twitter:** [@DjTrippiePea](https://twitter.com/DJTrippiePea)
 
 💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎💎
 
